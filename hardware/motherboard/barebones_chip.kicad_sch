@@ -27938,6 +27938,12 @@
 		(uuid "479d102e-5db3-4168-9117-1d1546813799")
 	)
 	(junction
+		(at 814.07 240.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "47f62d81-4444-4b32-9e3c-e3a79e290efa")
+	)
+	(junction
 		(at 278.13 895.35)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -31530,10 +31536,6 @@
 		(uuid "3b9f9b46-fc70-4f53-b6fd-a2bf3a84e666")
 	)
 	(no_connect
-		(at 816.61 201.93)
-		(uuid "3d3d0a81-c04e-43da-93fe-3d199ef7119e")
-	)
-	(no_connect
 		(at 816.61 166.37)
 		(uuid "3ec8abd1-7369-4f81-9eda-3f8de4f5f0e9")
 	)
@@ -31584,6 +31586,10 @@
 	(no_connect
 		(at 1197.61 114.3)
 		(uuid "479de65d-c832-4ef1-b798-caedd86c95ad")
+	)
+	(no_connect
+		(at 86.36 363.22)
+		(uuid "493fd447-4a2f-4965-952f-6cc58c687bba")
 	)
 	(no_connect
 		(at 1395.73 584.2)
@@ -31838,10 +31844,6 @@
 		(uuid "8591655a-8028-4cb8-aaef-e4d54feb3033")
 	)
 	(no_connect
-		(at 849.63 184.15)
-		(uuid "864ac6fc-6ed4-4c38-8af9-675bab7b8430")
-	)
-	(no_connect
 		(at 86.36 381)
 		(uuid "86a4b486-fc4e-46c8-a852-1dd14da1da96")
 	)
@@ -31852,10 +31854,6 @@
 	(no_connect
 		(at 986.79 566.42)
 		(uuid "883fd119-04ef-4aea-8bc4-f653a53c3349")
-	)
-	(no_connect
-		(at 849.63 219.71)
-		(uuid "88e853f1-40b4-4964-89dc-495055e69c91")
 	)
 	(no_connect
 		(at 816.61 222.25)
@@ -31904,10 +31902,6 @@
 	(no_connect
 		(at 849.63 278.13)
 		(uuid "90d304c3-679b-46c9-9a7a-e87546cd2f07")
-	)
-	(no_connect
-		(at 849.63 181.61)
-		(uuid "91756fd1-ca7d-4ae1-9608-82a3c3538e74")
 	)
 	(no_connect
 		(at 816.61 344.17)
@@ -32234,6 +32228,10 @@
 		(uuid "e446be69-f540-41f8-972e-5fb198661e5b")
 	)
 	(no_connect
+		(at 86.36 365.76)
+		(uuid "e6049b28-ac94-4133-8c03-888d2055f1b5")
+	)
+	(no_connect
 		(at 1074.42 703.58)
 		(uuid "e669a2a3-1794-43bb-b7c4-d04314b1b8fb")
 	)
@@ -32320,10 +32318,6 @@
 	(no_connect
 		(at 1013.46 744.22)
 		(uuid "fdada235-53ce-44de-83d9-edb081c24095")
-	)
-	(no_connect
-		(at 849.63 222.25)
-		(uuid "fdfc37fa-337d-4b63-8fc0-abfd69db7098")
 	)
 	(no_connect
 		(at 816.61 336.55)
@@ -32709,7 +32703,7 @@
 	)
 	(wire
 		(pts
-			(xy 798.83 240.03) (xy 816.61 240.03)
+			(xy 798.83 240.03) (xy 814.07 240.03)
 		)
 		(stroke
 			(width 0)
@@ -34026,6 +34020,16 @@
 			(type default)
 		)
 		(uuid "17c377bb-86d9-408d-bada-ca9fc3af47de")
+	)
+	(wire
+		(pts
+			(xy 814.07 201.93) (xy 814.07 240.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18427c51-64fc-463a-8251-a6115c9b6d24")
 	)
 	(wire
 		(pts
@@ -36286,6 +36290,16 @@
 			(type default)
 		)
 		(uuid "3ad193bc-212b-4c7e-83d2-c4b6a438aac2")
+	)
+	(wire
+		(pts
+			(xy 814.07 240.03) (xy 816.61 240.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3aee6efe-2ac1-49dd-a88e-e9c32521ea64")
 	)
 	(wire
 		(pts
@@ -39139,16 +39153,6 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 363.22) (xy 86.36 363.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66b828bc-4efc-4721-a145-c262a4a87186")
-	)
-	(wire
-		(pts
 			(xy 1427.48 974.09) (xy 1427.48 976.63)
 		)
 		(stroke
@@ -40916,6 +40920,16 @@
 			(type default)
 		)
 		(uuid "7fc2494a-c7db-409a-9d99-3ee9eb7f093b")
+	)
+	(wire
+		(pts
+			(xy 816.61 201.93) (xy 814.07 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fc35204-d06f-4539-bc51-2101ba7f0434")
 	)
 	(wire
 		(pts
@@ -46136,16 +46150,6 @@
 			(type default)
 		)
 		(uuid "d0233f4a-83a0-4116-90fe-33df62c2aa8c")
-	)
-	(wire
-		(pts
-			(xy 58.42 365.76) (xy 86.36 365.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d03dd750-437c-4b2e-88c7-27c4ff279ad8")
 	)
 	(wire
 		(pts
@@ -59305,16 +59309,6 @@
 		)
 		(uuid "0c3e8707-ce44-43c4-82ee-34e5fc215367")
 	)
-	(label "EMMC_D7"
-		(at 816.61 181.61 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "0d562ae5-45f3-4e33-a2d9-13baf990611e")
-	)
 	(label "EMMC_CMD"
 		(at 849.63 184.15 0)
 		(effects
@@ -59855,6 +59849,16 @@
 		)
 		(uuid "5f6cbea7-9a49-4a2f-8830-324d90dd55bc")
 	)
+	(label "EMMC_CLKOUT"
+		(at 849.63 219.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6115cb10-47d6-46e2-8655-c7aa5f27f6b6")
+	)
 	(label "EMMC_RSTN"
 		(at 887.73 308.61 180)
 		(effects
@@ -60244,6 +60248,16 @@
 			(justify right bottom)
 		)
 		(uuid "911dd493-8b5a-479c-a49c-89639b90fb9e")
+	)
+	(label "EMMC_CMD"
+		(at 849.63 222.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "92ddcc9d-6dce-44a0-bb2d-3e34f9f1024e")
 	)
 	(label "PCIE20_SATA30_0_AVDD_0V85"
 		(at 217.17 673.1 0)
@@ -61714,17 +61728,6 @@
 			(justify left)
 		)
 		(uuid "4b42cbbc-6c2e-4e37-9ead-593759ac1b71")
-	)
-	(hierarchical_label "I2C4_SDA_M1"
-		(shape input)
-		(at 58.42 365.76 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "4d50df41-d54d-48d1-a13b-9b369c6c1553")
 	)
 	(hierarchical_label "I2C4_SCL_M3"
 		(shape input)
@@ -63364,17 +63367,6 @@
 			(justify left)
 		)
 		(uuid "cd146d4b-842d-4764-b92e-981e980f9cbc")
-	)
-	(hierarchical_label "I2C4_SCL_M1"
-		(shape input)
-		(at 58.42 363.22 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "cdd3b4e6-b111-4454-9abe-703d03ed373e")
 	)
 	(hierarchical_label "HDMI1_TX1P_PORT{slash}eDP1_TX_D1P"
 		(shape input)
@@ -72240,7 +72232,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 779.4752 303.53 0)
 			(hide yes)
 			(show_name no)
@@ -72411,7 +72403,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 874.0648 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -76344,7 +76336,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 1313.18 98.298 90)
 			(hide yes)
 			(show_name no)
@@ -76849,6 +76841,98 @@
 			(project "barebones"
 				(path "/55e8bb80-206a-472b-ac89-6555b6c3d282/4f9867cc-a4f6-4624-9d42-d554af76a1d4"
 					(reference "C140")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 886.46 195.58 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "10afb1a3-a074-4e36-8887-acb847e9d6b0")
+		(property "Reference" "C65"
+			(at 894.842 196.596 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 894.842 194.056 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 885.4948 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 886.46 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 886.46 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 886.46 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "66dcbe46-28ee-4407-96a3-e9fd8fd90a23")
+		)
+		(pin "2"
+			(uuid "b8f8e546-b5f3-431f-abe5-318f16c985c0")
+		)
+		(instances
+			(project "barebones"
+				(path "/55e8bb80-206a-472b-ac89-6555b6c3d282/4f9867cc-a4f6-4624-9d42-d554af76a1d4"
+					(reference "C65")
 					(unit 1)
 				)
 			)
@@ -80805,7 +80889,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 787.908 161.29 90)
 			(hide yes)
 			(show_name no)
@@ -81111,98 +81195,6 @@
 			(project "barebones"
 				(path "/55e8bb80-206a-472b-ac89-6555b6c3d282/4f9867cc-a4f6-4624-9d42-d554af76a1d4"
 					(reference "C159")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 886.46 269.24 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "164d1390-a6d2-4be7-a286-4fccb3386bd1")
-		(property "Reference" "C59"
-			(at 894.842 270.256 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0.1uF"
-			(at 894.842 267.716 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 885.4948 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 886.46 269.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 886.46 269.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 886.46 269.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c9113113-0f39-4d91-9ea7-cc05f0192eb6")
-		)
-		(pin "2"
-			(uuid "c1730842-9ae1-4f21-adc0-e20d8d2e0242")
-		)
-		(instances
-			(project "barebones"
-				(path "/55e8bb80-206a-472b-ac89-6555b6c3d282/4f9867cc-a4f6-4624-9d42-d554af76a1d4"
-					(reference "C59")
 					(unit 1)
 				)
 			)
@@ -82482,7 +82474,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 770.128 196.85 90)
 			(hide yes)
 			(show_name no)
@@ -86435,98 +86427,6 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 869.95 233.68 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "228e1a24-e869-4a52-8de8-61d670d45742")
-		(property "Reference" "C58"
-			(at 878.332 234.696 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0.1uF"
-			(at 878.332 232.156 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 868.9848 229.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 869.95 233.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 869.95 233.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 869.95 233.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "312b41eb-ba66-44d2-baa6-cbc692d6ee79")
-		)
-		(pin "2"
-			(uuid "9faa5342-2c5a-464e-995f-2b9ea9eb5328")
-		)
-		(instances
-			(project "barebones"
-				(path "/55e8bb80-206a-472b-ac89-6555b6c3d282/4f9867cc-a4f6-4624-9d42-d554af76a1d4"
-					(reference "C58")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
 		(at 394.97 995.68 180)
 		(unit 1)
 		(body_style 1)
@@ -87546,7 +87446,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 871.982 356.87 90)
 			(hide yes)
 			(show_name no)
@@ -92203,7 +92103,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 792.988 196.85 90)
 			(hide yes)
 			(show_name no)
@@ -96015,7 +95915,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 777.748 196.85 90)
 			(hide yes)
 			(show_name no)
@@ -112533,7 +112433,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 1319.8348 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -112707,7 +112607,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 795.528 161.29 90)
 			(hide yes)
 			(show_name no)
@@ -125205,7 +125105,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 868.9848 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -126947,7 +126847,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 889.3048 328.93 0)
 			(hide yes)
 			(show_name no)
@@ -127997,7 +127897,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 800.608 196.85 90)
 			(hide yes)
 			(show_name no)
@@ -128118,99 +128018,6 @@
 			(project "barebones"
 				(path "/55e8bb80-206a-472b-ac89-6555b6c3d282/4f9867cc-a4f6-4624-9d42-d554af76a1d4"
 					(reference "#PWR017")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 787.4 256.54 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6b9aa936-761c-42f0-a0f5-8ca5d8371980")
-		(property "Reference" "C61"
-			(at 779.018 257.556 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0.1uF"
-			(at 779.018 255.016 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 788.3652 252.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 787.4 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 787.4 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 787.4 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "687b7f1f-8392-4f48-8a4c-9a221fc1bb40")
-		)
-		(pin "2"
-			(uuid "d2c16bc0-fe89-42fc-981b-2fd666df65d2")
-		)
-		(instances
-			(project "barebones"
-				(path "/55e8bb80-206a-472b-ac89-6555b6c3d282/4f9867cc-a4f6-4624-9d42-d554af76a1d4"
-					(reference "C61")
 					(unit 1)
 				)
 			)
@@ -135869,7 +135676,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 803.148 161.29 90)
 			(hide yes)
 			(show_name no)
@@ -147235,7 +147042,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 889.3048 300.99 0)
 			(hide yes)
 			(show_name no)
@@ -159841,7 +159648,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 871.982 302.26 90)
 			(hide yes)
 			(show_name no)
@@ -160069,98 +159876,6 @@
 			(project "barebones"
 				(path "/55e8bb80-206a-472b-ac89-6555b6c3d282/4f9867cc-a4f6-4624-9d42-d554af76a1d4"
 					(reference "C162")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 886.46 195.58 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9bce242a-4413-4dc4-b525-626646ee869a")
-		(property "Reference" "C56"
-			(at 894.842 196.596 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0.1uF"
-			(at 894.842 194.056 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 885.4948 191.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 886.46 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 886.46 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 886.46 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7084fee7-b879-440a-874d-2f5520e7ddf7")
-		)
-		(pin "2"
-			(uuid "b7d40f11-b474-42dd-8124-a198c3ae8eb9")
-		)
-		(instances
-			(project "barebones"
-				(path "/55e8bb80-206a-472b-ac89-6555b6c3d282/4f9867cc-a4f6-4624-9d42-d554af76a1d4"
-					(reference "C56")
 					(unit 1)
 				)
 			)
@@ -171796,6 +171511,99 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 787.4 256.54 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a7c4101d-b449-41fd-aaea-4e4bd20b03e8")
+		(property "Reference" "C61"
+			(at 779.018 257.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 779.018 255.016 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 788.3652 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 787.4 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 787.4 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 787.4 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5496c290-385c-4859-87ea-d57419d2e058")
+		)
+		(pin "2"
+			(uuid "6129a60a-8b3b-47cc-a800-0b43630dd645")
+		)
+		(instances
+			(project "barebones"
+				(path "/55e8bb80-206a-472b-ac89-6555b6c3d282/4f9867cc-a4f6-4624-9d42-d554af76a1d4"
+					(reference "C61")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:VCC")
 		(at 248.92 706.12 0)
 		(unit 1)
@@ -181321,7 +181129,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 861.06 347.472 90)
 			(hide yes)
 			(show_name no)
@@ -191778,7 +191586,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 1347.1652 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -192610,7 +192418,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 909.828 254 90)
 			(hide yes)
 			(show_name no)
@@ -197132,7 +196940,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 779.4752 331.47 0)
 			(hide yes)
 			(show_name no)
@@ -198698,7 +198506,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 785.368 196.85 90)
 			(hide yes)
 			(show_name no)
@@ -203402,6 +203210,98 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 886.46 269.24 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f5a3ca6b-b679-4aa6-9d2c-30215c40a61c")
+		(property "Reference" "C59"
+			(at 894.842 270.256 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 894.842 267.716 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 885.4948 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 886.46 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 886.46 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 886.46 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f1f1b8ef-9cd5-4a48-b86f-dc3188121c96")
+		)
+		(pin "2"
+			(uuid "6c8d389b-82b0-49f5-a725-8987c95736e0")
+		)
+		(instances
+			(project "barebones"
+				(path "/55e8bb80-206a-472b-ac89-6555b6c3d282/4f9867cc-a4f6-4624-9d42-d554af76a1d4"
+					(reference "C59")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 426.72 674.37 180)
 		(unit 1)
 		(body_style 1)
@@ -203660,6 +203560,98 @@
 			(project "barebones"
 				(path "/55e8bb80-206a-472b-ac89-6555b6c3d282/4f9867cc-a4f6-4624-9d42-d554af76a1d4"
 					(reference "C376")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 869.95 233.68 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f975ce11-1d59-4667-ac3d-d99008d8fd67")
+		(property "Reference" "C58"
+			(at 878.332 234.696 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 878.332 232.156 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 868.9848 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 869.95 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 869.95 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 869.95 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a36eafcc-5534-4714-abe2-e822940b32ca")
+		)
+		(pin "2"
+			(uuid "51507b98-4f14-4806-ad99-0c72de24dd76")
+		)
+		(instances
+			(project "barebones"
+				(path "/55e8bb80-206a-472b-ac89-6555b6c3d282/4f9867cc-a4f6-4624-9d42-d554af76a1d4"
+					(reference "C58")
 					(unit 1)
 				)
 			)

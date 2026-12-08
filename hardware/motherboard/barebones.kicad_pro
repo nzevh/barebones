@@ -546,7 +546,7 @@
         "microvia_drill": 0.1,
         "name": "FSPI",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.12,
         "tuning_profile": "FSPI",
@@ -561,7 +561,7 @@
         "microvia_drill": 0.1,
         "name": "LPDDR4X_DIFF",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 5,
+        "priority": 6,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.12,
         "tuning_profile": "LPDDR4x_DIFF",
@@ -576,7 +576,7 @@
         "microvia_drill": 0.1,
         "name": "LPDDR4x_ADDR/CTRL",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 3,
+        "priority": 4,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.12,
         "tuning_profile": "LPDDR4x_ADDR/CTRL",
@@ -591,7 +591,7 @@
         "microvia_drill": 0.1,
         "name": "LPDDR4x_CKE",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 2,
+        "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.12,
         "tuning_profile": "LPDDR4x_CKE",
@@ -606,7 +606,7 @@
         "microvia_drill": 0.1,
         "name": "LPDDR4x_DQ/DM",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 4,
+        "priority": 5,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.12,
         "tuning_profile": "LPDDR4x_DQ/DM",
@@ -621,10 +621,25 @@
         "microvia_drill": 0.1,
         "name": "USB3.0",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
+        "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.12,
         "tuning_profile": "USB3.0",
+        "via_diameter": 0.45,
+        "via_drill": 0.2
+      },
+      {
+        "clearance": 0.1,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.12,
+        "microvia_diameter": 0.25,
+        "microvia_drill": 0.1,
+        "name": "eMMC",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.12,
+        "tuning_profile": "eMMC",
         "via_diameter": 0.45,
         "via_drill": 0.2
       }
@@ -694,6 +709,42 @@
       {
         "netclass": "FSPI",
         "pattern": "^/?FSPI[-_](CLK|CS0|D[0-3]).*"
+      },
+      {
+        "netclass": "eMMC",
+        "pattern": "*EMMC_*"
+      },
+      {
+        "netclass": "Default",
+        "pattern": " "
+      },
+      {
+        "netclass": "LPDDR4x_ADDR/CTRL",
+        "pattern": "/DDR_CH0_A[0-5]_(A|B).*"
+      },
+      {
+        "netclass": "LPDDR4X_DIFF",
+        "pattern": "/DDR_CH0_CK_(A|B)_(N|P).*"
+      },
+      {
+        "netclass": "LPDDR4x_DQ/DM",
+        "pattern": "/DDR_CH0_DM[0-1]_(A|B).*"
+      },
+      {
+        "netclass": "LPDDR4X_DIFF",
+        "pattern": "/DDR_CH0_DQS[0-1]_(A|B)_(N|P).*"
+      },
+      {
+        "netclass": "LPDDR4x_DQ/DM",
+        "pattern": "/DDR_CH0_DQ[0-9]+_(A|B).*"
+      },
+      {
+        "netclass": "LPDDR4x_ADDR/CTRL",
+        "pattern": "/DDR_CH0_LP4.[^C]*_CS[0-1]_(A|B).*"
+      },
+      {
+        "netclass": "LPDDR4x_CKE",
+        "pattern": "/DDR_CH0_LP4.*_CKE[0-1].*_(A|B).*"
       }
     ]
   },
@@ -837,7 +888,7 @@
         "uuid": "55e8bb80-206a-472b-ac89-6555b6c3d282"
       }
     ],
-    "used_designators": "#PWR3-4,#PWR11-12,#PWR17-18,#PWR20-22,#PWR27-28,#PWR35-36,#PWR44-46,#PWR51-52,#PWR80-83,#PWR88-89,#PWR94-95,#PWR100-106,#PWR109-118,#PWR121-124,#PWR126,#PWR129-130,#PWR135,#PWR141-142,#PWR144,#PWR152,#PWR154-160,#PWR162,#PWR165-166,#PWR168-173,#PWR175-176,#PWR178,#PWR180-181,#PWR183-186,#PWR188,#PWR190,#PWR192,#PWR195-197,#PWR199,#PWR201,#PWR203,#PWR205,#PWR208-210,#PWR212,#PWR214,#PWR216-217,#PWR221-222,#PWR224-225,#PWR228,#PWR230-231,#PWR233-237,#PWR240-243,#PWR246,#PWR250-251,#PWR255,#PWR257-258,#PWR261-263,#PWR267,#PWR270,#PWR274-276,#PWR281-288,#PWR291-293,#PWR296-305,#PWR308,#PWR310-311,#PWR313-314,#PWR316-318,#PWR323-328,#PWR338,#PWR340,#PWR343-349,#PWR351-355,#PWR360-363,#PWR367-368,#PWR370,#PWR380,#PWR383,#PWR388,#PWR391,#PWR395-396,#PWR398-401,#PWR403-406,#PWR408-412,#PWR414-423,#PWR428-429,#PWR433-434,#PWR436,#PWR440,#PWR443-444,#PWR449-454,#PWR458-460,#PWR463-472,#PWR475-476,#PWR479-481,#PWR485-489,#PWR493-499,#PWR501-502,#PWR505-506,#PWR508,#PWR512-513,#PWR515,#PWR517-518,#PWR520,#PWR524,#PWR528,#PWR530-533,#PWR540-541,#PWR543-555,#PWR559-561,#PWR564-565,#PWR572,#PWR584,#PWR588-592,#PWR594-605,#PWR609-614,#PWR619-629,#PWR633,#PWR635-646,#PWR649,#PWR651-653,#PWR655,#PWR657-658,#PWR660,#PWR662,#PWR664-696,BT1,C3,C5-13,C16-31,C33-35,C38-43,C45-50,C53-64,C66-72,C74-77,C79-95,C101-102,C109-163,C165-166,C180-181,C184-185,C187-190,C192-193,C195-196,C198-202,C207-209,C213-216,C218-226,C242,C246-248,C251,C253-262,C264,C268-269,C280-283,C289-291,C295-299,C303-353,C358-359,C363-371,C374-387,C395,C397,C401,C404-405,C410,C413-417,C419-441,C443,C457-460,C462,C465-467,C473,C475,C477-478,C480-481,C483-485,C487,C489-490,C492-498,C500-502,C505-507,C510,C514-517,C519-521,C526-527,C530,C533-540,C544-548,C550-554,C560,C568-576,C579-581,C585,C589-594,C597-604,C606,C609,C612-754,D2-3,D12,D18-26,FL2-5,FPC1,H1-6,IC1,J1,J4-9,J13-17,J20-23,J26-27,L1-8,L14-15,L21-27,Q2,Q5,Q7-9,R8,R10,R16,R18-20,R23,R25-26,R30,R35-36,R38-40,R42-43,R45-48,R59,R63-64,R69,R81,R116-117,R121-122,R133,R135,R138-140,R142,R145,R148-158,R165-169,R172,R177-179,R182-183,R186-193,R195-197,R199,R201-203,R206-211,R213,R216-218,R220,R222-225,R227-228,R230-244,R249-254,R259-273,S5-8,U2-8,U10-11,U13,U15-17,U20-21,U23-29,U36,U39-40,U42,U44-53,U55-64,U66,U68-70,U72-73,U75-76,U78,U80,U84-86,VR1-2,Y8",
+    "used_designators": "#PWR3-4,#PWR11-12,#PWR17-18,#PWR20-22,#PWR27-28,#PWR35-36,#PWR44-46,#PWR51-52,#PWR80-83,#PWR88-89,#PWR94-95,#PWR100-106,#PWR109-118,#PWR121-124,#PWR126,#PWR129-130,#PWR135,#PWR141-142,#PWR144,#PWR152,#PWR154-160,#PWR162,#PWR165-166,#PWR168-173,#PWR175-176,#PWR178,#PWR180-181,#PWR183-186,#PWR188,#PWR190,#PWR192,#PWR195-197,#PWR199,#PWR201,#PWR203,#PWR205,#PWR208-210,#PWR212,#PWR214,#PWR216-217,#PWR221-222,#PWR224-225,#PWR228,#PWR230-231,#PWR233-237,#PWR240-243,#PWR246,#PWR250-251,#PWR255,#PWR257-258,#PWR261-263,#PWR267,#PWR270,#PWR274-276,#PWR281-288,#PWR291-293,#PWR296-305,#PWR308,#PWR310-311,#PWR313-314,#PWR316-318,#PWR323-328,#PWR338,#PWR340,#PWR343-349,#PWR351-355,#PWR360-363,#PWR367-368,#PWR370,#PWR380,#PWR383,#PWR388,#PWR391,#PWR395-396,#PWR398-401,#PWR403-406,#PWR408-412,#PWR414-423,#PWR428-429,#PWR433-434,#PWR436,#PWR440,#PWR443-444,#PWR449-454,#PWR458-460,#PWR463-472,#PWR475-476,#PWR479-481,#PWR485-489,#PWR493-499,#PWR501-502,#PWR505-506,#PWR508,#PWR512-513,#PWR515,#PWR517-518,#PWR520,#PWR524,#PWR528,#PWR530-533,#PWR540-541,#PWR543-555,#PWR559-561,#PWR564-565,#PWR572,#PWR584,#PWR588-592,#PWR594-605,#PWR609-614,#PWR619-629,#PWR633,#PWR635-646,#PWR649,#PWR651-653,#PWR655,#PWR657-658,#PWR660,#PWR662,#PWR664-696,BT1,C3,C5-13,C16-31,C33-35,C38-43,C45-50,C53-72,C74-77,C79-95,C101-102,C109-163,C165-166,C180-181,C184-185,C187-190,C192-193,C195-196,C198-202,C207-209,C213-216,C218-226,C242,C246-248,C251,C253-262,C264,C268-269,C280-283,C289-291,C295-299,C303-353,C358-359,C363-371,C374-387,C395,C397,C401,C404-405,C410,C413-417,C419-441,C443,C457-460,C462,C465-467,C473,C475,C477-478,C480-481,C483-485,C487,C489-490,C492-498,C500-502,C505-507,C510,C514-517,C519-521,C526-527,C530,C533-540,C544-548,C550-554,C560,C568-576,C579-581,C585,C589-594,C597-604,C606,C609,C612-754,D2-3,D12,D18-26,FL2-5,FPC1,H1-6,IC1,J1,J4-9,J13-17,J20-23,J26-27,L1-8,L14-15,L21-27,Q2,Q5,Q7-9,R8,R10,R16,R18-20,R23,R25-26,R30,R35-36,R38-40,R42-43,R45-48,R59,R63-64,R69,R81,R116-117,R121-122,R133,R135,R138-140,R142,R145,R148-158,R165-169,R172,R177-179,R182-183,R186-193,R195-197,R199,R201-203,R206-211,R213,R216-218,R220,R222-225,R227-228,R230-244,R249-254,R259-273,S5-8,U2-8,U10-11,U13,U15-17,U20-21,U23-29,U36,U39-40,U42,U44-53,U55-64,U66,U68-70,U72-73,U75-76,U78,U80,U84-86,VR1-2,Y8",
     "variants": []
   },
   "sheets": [
@@ -884,6 +935,14 @@
         "enable_time_domain_tuning": true,
         "layer_entries": [
           {
+            "bottom_reference_layer": "In1.Cu",
+            "delay": 5716400,
+            "diff_pair_gap": 0,
+            "signal_layer": "F.Cu",
+            "top_reference_layer": "UNDEFINED",
+            "width": 150000
+          },
+          {
             "bottom_reference_layer": "In3.Cu",
             "delay": 7015400,
             "diff_pair_gap": 0,
@@ -892,56 +951,27 @@
             "width": 120000
           },
           {
-            "bottom_reference_layer": "In6.Cu",
+            "bottom_reference_layer": "In8.Cu",
             "delay": 7015400,
             "diff_pair_gap": 0,
-            "signal_layer": "In5.Cu",
-            "top_reference_layer": "In4.Cu",
+            "signal_layer": "In7.Cu",
+            "top_reference_layer": "In6.Cu",
             "width": 120000
           },
           {
             "bottom_reference_layer": "UNDEFINED",
-            "delay": 5568800,
+            "delay": 5716400,
             "diff_pair_gap": 0,
             "signal_layer": "B.Cu",
-            "top_reference_layer": "In6.Cu",
+            "top_reference_layer": "In8.Cu",
             "width": 150000
           }
         ],
         "profile_name": "eMMC",
         "target_impedance": 50.0,
         "type": 0,
-        "via_overrides": [
-          {
-            "delay": 6720000,
-            "signal_layer_from": "F.Cu",
-            "signal_layer_to": "In5.Cu",
-            "via_layer_from": "F.Cu",
-            "via_layer_to": "B.Cu"
-          },
-          {
-            "delay": 9210000,
-            "signal_layer_from": "F.Cu",
-            "signal_layer_to": "B.Cu",
-            "via_layer_from": "F.Cu",
-            "via_layer_to": "B.Cu"
-          },
-          {
-            "delay": 4220000,
-            "signal_layer_from": "In2.Cu",
-            "signal_layer_to": "In5.Cu",
-            "via_layer_from": "F.Cu",
-            "via_layer_to": "B.Cu"
-          },
-          {
-            "delay": 0,
-            "signal_layer_from": "F.Cu",
-            "signal_layer_to": "B.Cu",
-            "via_layer_from": "F.Cu",
-            "via_layer_to": "B.Cu"
-          }
-        ],
-        "via_prop_delay": 6750000
+        "via_overrides": [],
+        "via_prop_delay": 7000000
       },
       {
         "enable_time_domain_tuning": true,
